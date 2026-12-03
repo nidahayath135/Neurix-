@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEURIX · Feelorah — Team Genesis</title>
+<style>
+:root{--bg:#072F33;--card:#0E4A4F;--acc:#2DD4BF;--mut:#A7DCD6;--wh:#fff;--red:#F87171}
+*{box-sizing:border-box;margin:0}html,body{height:100%;background:var(--bg);color:var(--wh);font-family:Calibri,'Segoe UI',system-ui,sans-serif}
+.slide{display:none;min-height:100%;padding:32px 6vw 90px;flex-direction:column;justify-content:center;gap:20px;max-width:1100px;margin:auto}
+.slide.on{display:flex}
+h1{font-size:clamp(40px,8vw,72px)}h2{font-size:clamp(26px,4.5vw,40px);border-bottom:4px solid var(--acc);padding-bottom:8px;width:fit-content}
+.tag{color:var(--acc);letter-spacing:.2em;font-size:13px;font-weight:700}.sub{color:var(--acc);font-size:clamp(18px,3vw,26px)}.mut{color:var(--mut)}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}.card b{display:block;font-size:17px}.card small{color:var(--mut)}
+.white{background:#fff;color:#072F33}.white h3{color:#0E7C7B}.bad h3{color:var(--red)}
+li{list-style:none;padding:8px 0;font-size:18px}.bad li::before{content:"✕  ";color:var(--red)}.white li::before{content:"✓  ";color:#0E7C7B;font-weight:700}
+.flow{display:flex;flex-wrap:wrap;gap:8px}.flow div{flex:1 1 140px;background:var(--acc);color:#072F33;font-weight:700;padding:14px 10px;text-align:center;clip-path:polygon(0 0,88% 0,100% 50%,88% 100%,0 100%,8% 50%)}
+.shot{border:2px dashed var(--acc);border-radius:12px;min-height:130px;display:grid;place-items:center;color:var(--mut)}
+.stack{display:grid;grid-template-columns:110px 1fr;gap:8px}.stack b{background:var(--acc);color:#072F33;border-radius:10px;padding:8px;text-align:center}.stack span{background:var(--card);border-radius:10px;padding:8px 12px}
+.big{font-size:clamp(24px,5vw,44px);color:var(--acc);font-weight:700;text-align:center}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:16px;padding:14px;background:#051f22}
+button{background:var(--acc);border:0;border-radius:10px;padding:10px 20px;font-weight:700;color:#072F33;font-size:16px;cursor:pointer}
+</style></head><body>
+
+<section class="slide on">
+ <div class="tag">TEAM GENESIS | NEURIX | AGENTIC AI</div>
+ <h1>🧠 Feelorah</h1><div class="sub">Your AI companion for mind and body.</div>
+ <p class="mut">Healthcare guidance is scattered and unreliable. No personal support in one place.</p>
+ <p><b style="color:var(--acc)">Who faces it:</b> college students, young adults, anyone unsure about symptoms or nearby hospitals.</p>
+ <div class="grid g3">
+  <div class="card"><b>🫂 Loneliness, stress, anxiety</b><small>~1 in 7 teens affected (WHO)*</small></div>
+  <div class="card"><b>🗣️ Stigma &amp; counselor shortage</b><small>&lt;1 psychiatrist per 100k (India)*</small></div>
+  <div class="card"><b>🔍 Google self-diagnosis, delayed care</b><small>~7% of searches are health-related*</small></div>
+ </div><small class="mut"><i>*Statistics: verify before using</i></small>
+</section>
+
+<section class="slide"><h2>From broken journey to one platform</h2>
+ <div class="grid g2">
+  <div class="card bad"><h3>Today</h3><ul><li>Random searching</li><li>Unreliable info</li><li>Ignored symptoms</li><li>Delayed care</li><li>No personalization</li></ul></div>
+  <div class="card white"><h3>Feelorah</h3><ul><li>Reads mood: voice, face, journal</li><li>Personalized wellness support</li><li>Preliminary health guidance</li><li>Finds nearby hospitals</li><li>Flags urgent situations</li></ul></div>
+ </div></section>
+
+<section class="slide"><h2>Six agents, one companion</h2>
+ <div class="grid g3">
+  <div class="card"><b>😊 Mood Agent</b><small>voice · face · text</small></div>
+  <div class="card"><b>🩺 Symptom Triage Agent</b><small>preliminary guidance</small></div>
+  <div class="card"><b>💚 Wellness Coach Agent</b><small>activities · games · art</small></div>
+  <div class="card"><b>🏥 Hospital Locator Agent</b><small>nearby care</small></div>
+  <div class="card"><b>🚨 Escalation Agent</b><small>crisis · emergency contacts</small></div>
+  <div class="card"><b>📖 Memory / Tracking Agent</b><small>journal · mood history</small></div>
+ </div>
+ <div class="tag">HOW IT WORKS</div>
+ <div class="flow"><div>1 Register</div><div>2 Share mood (voice, face, text)</div><div>3 AI analysis</div><div>4 Support or hospital</div><div>5 Dashboard tracking</div></div></section>
+
+<section class="slide"><h2>Live prototype + tech stack</h2>
+ <div class="grid g3">
+  <div class="card"><b>😊 Vibe Check</b></div><div class="card"><b>📖 Alive Journal</b></div><div class="card"><b>💗 Soul Space</b></div>
+  <div class="card"><b>🧩 Mind Games</b></div><div class="card"><b>🎮 Fun Zone</b></div><div class="card"><b>🎨 Art Space</b></div>
+ </div>
+ <div class="grid g3"><!-- Replace with <img src="shots/1.png"> --><div class="shot">Screenshot 1</div><div class="shot">Screenshot 2</div><div class="shot">Screenshot 3</div></div>
+ <div class="stack">
+  <b>Frontend</b><span>React.js · HTML · CSS · JavaScript · Chart.js</span>
+  <b>Backend</b><span>Python FastAPI · PostgreSQL</span>
+  <b>AI / ML</b><span>Python + Scikit-learn · Hugging Face · LLM API</span>
+  <b>Services</b><span>OpenStreetMap (hospitals) · GitHub</span>
+ </div></section>
+
+<section class="slide"><h2>Impact, responsibility, future</h2>
+ <div class="grid g3">
+  <div class="card"><h3 style="color:var(--acc)">📈 Impact</h3><ul><li>Early help-seeking</li><li>Better health awareness</li><li>Accessible support for all</li></ul></div>
+  <div class="card"><h3 style="color:var(--acc)">🛡️ Responsible AI</h3><ul><li>Privacy &amp; data security</li><li>Not a replacement for doctors</li><li>Crisis escalation safeguard</li></ul></div>
+  <div class="card"><h3 style="color:var(--acc)">🚀 Future scope</h3><ul><li>Multilingual support</li><li>Wearable integration</li><li>Counselor connect</li><li>Voice companion</li></ul></div>
+ </div>
+ <div class="big">Feel heard. Get guided. Stay well.</div><p style="text-align:center;font-size:20px">Thank you, Team NEURIX</p></section>
+
+<nav><button onclick="go(-1)">◀ Prev</button><span id="n" class="mut"></span><button onclick="go(1)">Next ▶</button></nav>
+<script>
+const S=[...document.querySelectorAll('.slide')];let i=0;
+function go(d){i=Math.max(0,Math.min(S.length-1,i+d));S.forEach((s,k)=>s.classList.toggle('on',k===i));document.getElementById('n').textContent=(i+1)+' / '+S.length}
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});go(0);
+</script></body></html>
